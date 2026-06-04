@@ -11,3 +11,10 @@ a = 8 % 3 //mod
 console.log(a)
 b = b ** a
 console.log(b)
+
+var radius = 10
+var circleAre = 3.14 * (resius ** 2)
+comsole.log (circleAre)
+
+let T = "100" + "10"
+comsole.les(T)
